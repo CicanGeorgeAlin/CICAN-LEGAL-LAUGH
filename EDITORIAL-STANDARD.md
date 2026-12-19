@@ -26,8 +26,10 @@ Keep four visibly distinct layers:
 
 A punchline is never evidence of a legal rule.
 
-## 6. Ireland constitutional exclusion
-Do not ingest, index, cite, quote, analyse or use the Constitution of Ireland as comedy material. If a document or page includes constitutional material alongside statutes, isolate the statutory source and verify that no constitutional content has entered the episode. When uncertain, do not publish.
+## 6. Constitutional and foundational legal material
+Constitutions are within scope and must not be excluded from legal-literacy coverage. Treat constitutional provisions with the same evidence-first discipline as other law, while recognising their distinct legal status and importance. For each constitutional topic, verify the official text, amendments, relevant judicial interpretation, date and jurisdiction. Do not present an isolated constitutional clause as the whole legal position.
+
+For EU coverage, do not describe the European Union as a state with one national constitution. Identify the Treaties as EU primary law and the Charter of Fundamental Rights as having the same legal value as the Treaties, while accurately explaining the Charter's scope and the limits of EU competences. Distinguish EU law from each Member State's national constitution and legal system.
 
 ## 7. Translation
 Preserve legal terms and identify the original language. Label unofficial translations. Humour must be adapted, not mechanically translated. Gaeilge publication requires fluent-speaker review.
