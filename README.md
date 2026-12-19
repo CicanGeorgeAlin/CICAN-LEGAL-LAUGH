@@ -2,10 +2,10 @@
 
 **READ THE LAW. UNDERSTAND THE LAW. LAUGH AT THE LAW.**
 
-A trilingual (English, Romanian, Gaeilge) legal-literacy and original-comedy project covering constitutions, legislation, regulations, treaties and relevant case law in Ireland, Romania and the European Union.
+An English-language legal-literacy and original-comedy project covering constitutions, legislation, regulations, treaties and relevant case law in Ireland, Romania and the European Union.
 
-## Important exclusion
-The Constitution of Ireland is completely outside the scope of this project. It is not a source, subject, comparison or target of comedy.
+## Language policy
+The public website, navigation, explanations and comedy presentation are in English. Official legal sources may remain in their original language, with English explanations or clearly labelled translations.
 
 ## Website
 GitHub Pages project site: https://cicangeorgealin.github.io/CICAN-LEGAL-LAUGH/
