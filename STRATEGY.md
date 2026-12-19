@@ -6,8 +6,8 @@
 **Hosting target:** GitHub Pages  
 **Mission:** Make people curious about law, help them understand real legislation, and entertain them with original comedy.
 
-## Absolute exclusion
-The Constitution of Ireland is entirely outside scope. Do not search, ingest, quote, summarise, compare, joke about, or derive comedy from it. Exclude it at source ingestion, editorial review, search indexing, and publication. If a source page mixes constitutional and statutory material, isolate only eligible statutory material and verify the exclusion before publication.
+## Inclusive legal scope
+No legal category is excluded by default. Include national constitutions, statutes, regulations, treaties, relevant court decisions and other authoritative legal materials. Constitutional topics require careful sourcing, amendment tracking and judicial-context checks. For EU coverage, distinguish EU primary law (including the Treaties and Charter of Fundamental Rights) from the national constitutions and laws of Member States; do not describe the EU as a state with one national constitution.
 
 ## Positioning
 A trilingual legal-literacy and comedy media brand. The law is the factual foundation; comedy is a clearly labelled creative layer. The joke targets drafting complexity, administrative friction, procedural oddities and the gap between formal language and everyday life—not vulnerable people or people exercising legal rights.
