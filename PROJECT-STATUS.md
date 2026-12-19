@@ -8,7 +8,7 @@
 Estimated weighted completion: **27%**. See [COMPLETION-SCORECARD.md](COMPLETION-SCORECARD.md) for the calculation and acceptance tests.
 
 ## Current stage
-Episode-archive structure added; first deployment remains blocked.
+Initial website and episode archive deployed successfully; first user testing is next.
 
 ## Completed
 - Project identity, mission and three-language ambition established.
@@ -20,8 +20,9 @@ Episode-archive structure added; first deployment remains blocked.
 - GitHub Pages deployment workflow committed.
 - Initial legal research queue prepared with source links and explicit verification gates.
 
-## Blocked
-- GitHub Pages has not yet been enabled for this repository. The deployment workflow was tested and failed at Configure Pages because the GitHub integration cannot create the Pages site. Repository owner must select Settings → Pages → Build and deployment → Source: GitHub Actions. Then rerun the workflow and verify the live URL.
+## Deployment verified
+- GitHub Actions run `50494976389` completed successfully: build, deploy and report-build-status jobs all passed.
+- Public Pages deployment is published at https://cicangeorgealin.github.io/CICAN-LEGAL-LAUGH/ . Manual phone/desktop visual smoke testing is still pending.
 
 ## Not yet complete
 - Full trilingual interface and content; current language selector is a prototype, not a complete translation.
