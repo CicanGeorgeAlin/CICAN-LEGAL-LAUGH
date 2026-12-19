@@ -1,13 +1,13 @@
 # Editorial & Legal Integrity Standard
 
 ## 1. Scope
-CICAN LEGAL LAUGH covers eligible legislation from Ireland, Romania and the European Union. The Constitution of Ireland is categorically excluded from every part of the project.
+CICAN LEGAL LAUGH covers constitutional law, legislation, regulations, treaties, relevant case law and other legal materials from Ireland, Romania and the European Union. No category is excluded by default. Inclusion does not remove the need for source, status, scope and context verification.
 
 ## 2. Source hierarchy
 Use official sources first:
-- Ireland: https://www.irishstatutebook.ie/
-- Romania: https://legislatie.just.ro/
-- European Union: https://eur-lex.europa.eu/
+- Ireland: https://www.irishstatutebook.ie/ (including the Constitution)
+- Romania: https://legislatie.just.ro/ and the Romanian Chamber of Deputies constitutional text: https://www.cdep.ro/ords/pls/dic/site.page?id=371
+- European Union: https://eur-lex.europa.eu/ (Treaties, Charter of Fundamental Rights, legislation and case law)
 
 Secondary commentary may help explain context but cannot replace the official legal text for verification.
 
