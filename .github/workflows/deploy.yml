@@ -22,7 +22,6 @@ jobs:
       - name: Configure Pages
         uses: actions/configure-pages@v5
         with:
-          enablement: true
       - name: Validate required files
         run: |
           test -f index.html
