@@ -4,6 +4,9 @@
 **Repository:** https://github.com/CicanGeorgeAlin/CICAN-LEGAL-LAUGH  
 **Branch:** main
 
+## Overall completion
+Estimated weighted completion: **27%**. See [COMPLETION-SCORECARD.md](COMPLETION-SCORECARD.md) for the calculation and acceptance tests.
+
 ## Current stage
 Foundation implementation and first deployment setup.
 
