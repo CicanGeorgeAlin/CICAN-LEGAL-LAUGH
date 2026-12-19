@@ -84,7 +84,7 @@ Do not inflate completion using page count or jokes drafted. Legal accuracy and 
 - Outdated law: dated verification and version history.
 - Misleading jokes: explicit comedy label and fact/joke distinction.
 - Jurisdiction confusion: mandatory jurisdiction badge on every item.
-- Constitutional exclusion breach: exclusion in ingestion and editorial checks.
+- Constitutional misdescription: verify constitutional text, amendment history, judicial interpretation and jurisdiction; distinguish EU and national legal orders.
 - Poor translation: fluent-speaker review.
 - Copyright/database terms: check source reuse terms; prefer links and metadata, quote only what is needed and permitted.
 - Legal advice confusion: clear disclaimer and avoid personalised legal conclusions.
