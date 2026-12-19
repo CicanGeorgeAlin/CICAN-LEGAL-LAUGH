@@ -8,13 +8,14 @@
 Estimated weighted completion: **27%**. See [COMPLETION-SCORECARD.md](COMPLETION-SCORECARD.md) for the calculation and acceptance tests.
 
 ## Current stage
-Foundation implementation and first deployment setup.
+Episode-archive structure added; first deployment remains blocked.
 
 ## Completed
 - Project identity, mission and three-language ambition established.
 - Ireland, Romania and EU legal-source architecture defined.
 - Absolute exclusion of the Constitution of Ireland recorded in the homepage and editorial standard.
-- Responsive static homepage committed.
+- Responsive static homepage committed and updated with an Episodes entry point.
+- Dedicated `episodes/index.html` archive committed with the original comedy pilot and clearly labelled, unverified legal research leads.
 - Initial README, international strategy and editorial standard committed.
 - GitHub Pages deployment workflow committed.
 - Initial legal research queue prepared with source links and explicit verification gates.
@@ -28,7 +29,7 @@ Foundation implementation and first deployment setup.
 - First approved legal-comedy episodes.
 - Native/fluent Gaeilge editorial review.
 - Searchable legislation catalogue and filters.
-- Episode detail pages, amendment/version history and corrections log.
+- Individual episode detail pages, amendment/version history and corrections log.
 - Automated link, accessibility, responsive and deployment tests.
 - SEO metadata, sitemap, robots.txt, social preview and analytics/privacy review.
 - Five tested short-form performances and first live stand-up set.
@@ -36,4 +37,4 @@ Foundation implementation and first deployment setup.
 ## Completion measurement
 Do not count a planned feature as complete. A task passes only when implemented and tested. Legal-content completion requires source and status verification, not just a working page. Performance completion requires rehearsed and reviewed material, not just a written script.
 
-The project is not 100% complete. This file is the baseline for honest progress reporting.
+Latest deployment check: the workflow run triggered by the episode-archive commit completed with failure; the public Pages URLs could not be verified. Repository files themselves were fetched successfully from GitHub.\n\nThe project is not 100% complete. This file is the baseline for honest progress reporting.
